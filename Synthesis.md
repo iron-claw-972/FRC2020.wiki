@@ -1,5 +1,5 @@
 # **What is Synthesis?**
-Autodesk Synthesis is a program that can simulate a robot, the field, and (supposedly) run code on said robot. While in theory a very useful tool, in practice it is too broken and difficult to use to be helpful, though you are welcome to try.
+Autodesk Synthesis is a program that can simulate a robot, the field, and (supposedly) run code on said robot. While in theory a very useful tool, in practice broken and difficult to use, though you are welcome to try.
 
 # **How do I use Synthesis?**
 ## Adding joints to your robot
